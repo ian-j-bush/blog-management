@@ -1,7 +1,8 @@
 package com.ianjbush.blogmanagement.comments;
 
+import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 
-@WebMvcTest(CommentController.class)
+@SpringBootTest
 public class CommentControllerIT {
 }

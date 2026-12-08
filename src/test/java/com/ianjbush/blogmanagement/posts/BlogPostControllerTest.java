@@ -1,5 +1,6 @@
 package com.ianjbush.blogmanagement.posts;
 
+import com.ianjbush.blogmanagement.comments.CommentService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.junit.jupiter.MockitoExtension;
@@ -17,6 +18,9 @@ public class BlogPostControllerTest {
 
     @MockitoBean
     BlogPostService blogPostService;
+
+    @MockitoBean
+    CommentService commentService;
 
     @BeforeEach
     void setup() {
