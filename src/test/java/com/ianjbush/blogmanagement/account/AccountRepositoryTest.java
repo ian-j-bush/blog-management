@@ -26,4 +26,9 @@ class AccountRepositoryTest {
     @Test
     void findAll() {
     }
+
+    @Test
+    void testGetAccountById() {
+    }
+
 }
