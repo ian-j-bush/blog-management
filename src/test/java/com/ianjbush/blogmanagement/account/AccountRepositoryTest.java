@@ -11,11 +11,6 @@ import java.util.List;
 @DataJpaTest
 class AccountRepositoryTest {
 
-    /*
-     * Unit Tests
-     *
-     */
-
     @Autowired
     private AccountRepository accountRepository;
 
@@ -26,4 +21,9 @@ class AccountRepositoryTest {
     @Test
     void findAll() {
     }
+
+    @Test
+    void testGetAccountById() {
+    }
+
 }
